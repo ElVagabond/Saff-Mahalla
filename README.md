@@ -1,5 +1,7 @@
 # Saff Mahalla
 
+Start with the [project context and engineering review](CONTEXT.md), then read the [product plan](plan.md), [design specification](design.md), and [implementation draft](implementation.md).
+
 ## Codex development setup
 
 This repository uses [gstack](https://github.com/garrytan/gstack) for engineering planning, code review, and QA. The setup below pins gstack to the reviewed release, `v1.109.1.0`.
